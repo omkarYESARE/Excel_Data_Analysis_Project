@@ -6,7 +6,7 @@
 As a former job seeker, I’ve always been surprised by the lack of data exploring the most optimal jobs and skills in the data science market. I set out to understand what skills top employers request and how to land more pay.
 
 ### Skill v/s Salary Analysis File
-My final Analysis is in [Skill_SALARY_ANALYSIS.xlsx](P2_Data_Jobs_Salary_Skill_Analysis\P2_Skill_Salary_Analysis.xlsx).
+My final Analysis is in [Skill_SALARY_ANALYSIS.xlsx](../P2_Data_Jobs_Salary_Skill_Analysis\P2_Skill_Salary_Analysis.xlsx).
 
 ### Questions to Analyze
 
@@ -53,22 +53,22 @@ It includes detailed information on:
 - Then, I transformed each query by changing column types, removing unnecessary columns, cleaning text to eliminate specific words, and trimming excess whitespace.
     - 📊 data_jobs_all
 
-        ![2_Project_Analysis_Screenshot1.png](assets/s1.png)
+        ![2_Project_Analysis_Screenshot1.png](../assets/s1.png)
 
     - 🛠️ data_job_skills
 
-        ![2_Project_Analysis_Screenshot2.png](assets/s2.png)
+        ![2_Project_Analysis_Screenshot2.png](../assets/s2.png)
 
 #### 🔗 Load
 
 - Finally, I loaded both transformed queries into the workbook, setting the foundation for my subsequent analysis.
     - 📊 data_jobs_all
 
-        ![2_Project_Analysis_Screenshot3.png](assets/t1.png)
+        ![2_Project_Analysis_Screenshot3.png](../assets/t1.png)
 
     - 🛠️ data_job_skills
 
-        ![2_Project_Analysis_Screenshot4.png](assets/t3.png)
+        ![2_Project_Analysis_Screenshot4.png](../assets/t3.png)
 
 ### 📊 Analysis
 
@@ -77,7 +77,7 @@ It includes detailed information on:
 - 📈 There is a positive correlation between the number of skills requested in job postings and the median salary, particularly in roles like Senior Data Engineer and Data Scientist.
 - 💼 Roles that require fewer skills, like Business Analyst, tend to offer lower salaries, suggesting that more specialized skill sets command higher market value.
 
-    ![2_Project_Analysis_Chart1.png](assets/g4.png)
+    ![2_Project_Analysis_Chart1.png](../assets/g4.png)
 
 #### 🤔 So What
 
@@ -113,7 +113,7 @@ It includes detailed information on:
 - 💼 Job roles like Senior Data Engineer and Data Scientist command higher median salaries both in the US and internationally, showcasing the global demand for high-level data expertise.
 - 💰 The salary disparity between India and Non-India roles is particularly notable in high-tech jobs, which might be influenced by the concentration of tech industries in India.
 
-    ![2_Project_Analysis_Chart2.png](assets/t2.png)
+    ![2_Project_Analysis_Chart2.png](../assets/t2.png)
 
 #### **🤔 So What**
 
@@ -132,13 +132,13 @@ It includes detailed information on:
 
 - I created a relationship between my two tables using the `job_id` column.
 
-    ![2_Project_Analysis_Screenshot5.png](assets/g3.png)
+    ![2_Project_Analysis_Screenshot5.png](../assets/g3.png)
 
 #### 📃 Power Pivot Menu
 
 - The Power Pivot menu was used to refine my data model and makes it easy to create measures.
 
-    ![2_Project_Analysis_Screenshot6.png](assets/t5.png)
+    ![2_Project_Analysis_Screenshot6.png](../assets/t5.png)
 
 ### 📊Analysis
 
@@ -147,7 +147,7 @@ It includes detailed information on:
 - 💻 SQL and Python dominate as top skills in data-related jobs, reflecting their foundational role in data processing and analysis.
 - ☁️ Emerging technologies like AWS and Azure also show significant presence, underlining the industry's shift towards cloud services and big data technologies.
 
-    ![2_Project_Analysis_Chart3.png](assets/g2.png)
+    ![2_Project_Analysis_Chart3.png](../assets/g2.png)
 
 #### 🤔So What
 
@@ -171,7 +171,7 @@ It includes detailed information on:
 - 💰 Higher median salaries are associated with skills like Python, Oracle, and SQL, suggesting their critical role in high-paying tech jobs.
 - 📉 Skills like PowerPoint and Word have the lowest median salaries and likelihood, indicating less specialization and demand in high-salary sectors.
 
-    ![2_Project_Analysis_Chart4.png](assets/g1.png)
+    ![2_Project_Analysis_Chart4.png](../assets/g1.png)
 
 ### 🤔So What
 

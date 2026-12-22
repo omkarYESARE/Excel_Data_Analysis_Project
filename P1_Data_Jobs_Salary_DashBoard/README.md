@@ -1,6 +1,6 @@
 # Excel Salary Dashboard
 
-![Salary_Dashboard.gif](assets/DS_Dashboard-ezgif.com-optimize.gif)
+![Salary_Dashboard.gif](../assets\DS_Dashboard-ezgif.com-optimize.gif)
 
 ## Introduction
 
@@ -9,7 +9,7 @@ This data jobs salary dashboard was created to help job seekers investigate sala
 The data is from my Excel course, which provides a foundation in analyzing data using this powerful tool. The data contains detailed information on job titles, salaries, locations, and essential skills that are presented here.
 
 ### Dashboard File
-My final dashboard is in [DS_Salary_Dashboard_FINAL.xlsx](P1_Data_Jobs_Salary_DashBoard/DS_SALARY_Dashboard_FINAL.xlsx).
+My final dashboard is in [DS_Salary_Dashboard_FINAL.xlsx](../P1_Data_Jobs_Salary_DashBoard/DS_SALARY_Dashboard_FINAL.xlsx).
 
 ### Excel Skills Used
 
@@ -34,7 +34,7 @@ The dataset used for this project contains real-world data science job informati
 
 #### 📊 Data Analysis Job Salaries - Bar Chart
 
-<img src="assets/g7.png" width="950" height="550" alt="Salary Dashboard Chart1">
+<img src="../assets/g7.png" width="950" height="550" alt="Salary Dashboard Chart1">
 
 - 🛠️ **Excel Features:** Utilized bar chart feature (with formatted salary values) and optimized layout for clarity.
 - 🎨 **Design Choice:** Horizontal bar chart for visual comparison of median salaries.
@@ -43,7 +43,7 @@ The dataset used for this project contains real-world data science job informati
 
 #### 🗺️ Country Median Salaries - Map Chart
 
-![1_Salary_Dashboard_Chart2.png](assets/Median_Salary_MapChart-ezgif.com-optimize.gif)
+![1_Salary_Dashboard_Chart2.png](../assets/Median_Salary_MapChart-ezgif.com-optimize.gif)
 
 - 🛠️ **Excel Features:** Utilized Excel's map chart feature to plot median salaries globally.
 - 🎨 **Design Choice:** Color-coded map to visually differentiate salary levels across regions.
@@ -74,11 +74,11 @@ IF(
 
 🍽️ Background Table
 
-![1_Salary_Dashboard_Screenshot1.png](assets/t7.png)
+![1_Salary_Dashboard_Screenshot1.png](../assets/t7.png)
 
 📉 Dashboard Implementation
 
-<img src="assets/g6.png" width="400" height="500" alt="Salary Dashboard Title">
+<img src="../assets/g6.png" width="400" height="500" alt="Salary Dashboard Title">
 
 #### ⏰ Count of Job Schedule Type
 
@@ -91,11 +91,11 @@ IF(
 
 🍽️ Background Table
 
-![1_Salary_Dashboard_Type.png](assets/t6.png)
+![1_Salary_Dashboard_Type.png](../assets/t6.png)
 
 📉 Dashboard Implementation:
 
-<img src="assets/g5.png" width="350" height="500" alt="Salary Dashboard Type">
+<img src="../assets/g5.png" width="350" height="500" alt="Salary Dashboard Type">
 
 ### ❎ Data Validation
 
@@ -106,7 +106,7 @@ IF(
     - 🚫 Incorrect or inconsistent entries are prevented
     - 👥 Overall usability of the dashboard is enhanced
 
-<img src="assets/Data_Validation-ezgif.com-optimize.gif" width="425" height="400" alt="Salary Dashboard Data Validation">
+<img src="../assets/Data_Validation-ezgif.com-optimize.gif" width="425" height="400" alt="Salary Dashboard Data Validation">
 
 ## Conclusion
 
