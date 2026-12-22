@@ -1,6 +1,6 @@
 # Excel Salary Dashboard
 
-![Salary_Dashboard.png](/0_Resources/Images/1_Salary_Dashboard_Final_Dashboard.gif)
+![Salary_Dashboard.png](assets/Screenshot2026-12-22163106.png)
 
 ## Introduction
 
